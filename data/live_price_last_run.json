@@ -1,7 +1,7 @@
 {
   "scanned": 80,
   "matched": 0,
-  "failed": 1,
+  "failed": 0,
   "stores": [
     "Snowys",
     "BCF",
@@ -12,5 +12,5 @@
   "category": null,
   "limit": 80,
   "refresh_all": false,
-  "next_offset": 319
+  "next_offset": 399
 }
