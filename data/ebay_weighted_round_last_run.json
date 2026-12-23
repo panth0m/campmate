@@ -70,10 +70,10 @@
     {
       "category": "stoves",
       "requested": 12,
-      "added": 0,
+      "added": 1,
       "brands": {
         "Coleman": 0,
-        "Companion": 0,
+        "Companion": 1,
         "Jetboil": 0,
         "Primus": 0,
         "MSR": 0,
@@ -83,7 +83,7 @@
         "Trangia": 0,
         "Gasmate": 0
       },
-      "sourceCount": 1077,
+      "sourceCount": 1078,
       "stateFile": "/home/runner/work/campmate/campmate/data/ebay_incremental_state.json"
     },
     {
@@ -102,7 +102,7 @@
         "Companion": 0,
         "Vango": 0
       },
-      "sourceCount": 1077,
+      "sourceCount": 1078,
       "stateFile": "/home/runner/work/campmate/campmate/data/ebay_incremental_state.json"
     },
     {
@@ -121,9 +121,9 @@
         "Wanderer": 0,
         "Big Agnes": 0
       },
-      "sourceCount": 1077,
+      "sourceCount": 1078,
       "stateFile": "/home/runner/work/campmate/campmate/data/ebay_incremental_state.json"
     }
   ],
-  "added_total": 0
+  "added_total": 1
 }
