@@ -3,62 +3,62 @@
     "tents": {
       "brands": {
         "Coleman": {
-          "offset": 384100,
-          "runs": 3841,
+          "offset": 384200,
+          "runs": 3842,
           "added": 121,
-          "emptyPages": 92
+          "emptyPages": 93
         },
         "OZtrail": {
-          "offset": 384100,
-          "runs": 3841,
+          "offset": 384200,
+          "runs": 3842,
           "added": 57,
-          "emptyPages": 91
+          "emptyPages": 92
         },
         "BlackWolf": {
-          "offset": 379000,
-          "runs": 3790,
+          "offset": 379100,
+          "runs": 3791,
           "added": 7,
-          "emptyPages": 104
+          "emptyPages": 105
         },
         "Sea to Summit": {
-          "offset": 384800,
-          "runs": 3848,
-          "added": 2,
-          "emptyPages": 101
-        },
-        "Darche": {
           "offset": 384900,
           "runs": 3849,
+          "added": 2,
+          "emptyPages": 102
+        },
+        "Darche": {
+          "offset": 385000,
+          "runs": 3850,
           "added": 7,
-          "emptyPages": 100
+          "emptyPages": 101
         },
         "Hilleberg": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         },
         "The North Face": {
-          "offset": 80000,
-          "runs": 800,
+          "offset": 82000,
+          "runs": 820,
           "added": 1,
           "emptyPages": 260
         },
         "Big Agnes": {
-          "offset": 384900,
-          "runs": 3849,
+          "offset": 385000,
+          "runs": 3850,
           "added": 3,
-          "emptyPages": 102
+          "emptyPages": 103
         },
         "Vango": {
-          "offset": 384500,
-          "runs": 3845,
+          "offset": 384600,
+          "runs": 3846,
           "added": 47,
-          "emptyPages": 97
+          "emptyPages": 98
         },
         "Zempire": {
-          "offset": 131300,
-          "runs": 1313,
+          "offset": 133300,
+          "runs": 1333,
           "added": 1,
           "emptyPages": 233
         }
@@ -67,320 +67,320 @@
     "chairs": {
       "brands": {
         "Coleman": {
-          "offset": 382200,
-          "runs": 3822,
+          "offset": 382300,
+          "runs": 3823,
           "added": 115,
-          "emptyPages": 73
+          "emptyPages": 74
         },
         "OZtrail": {
-          "offset": 382900,
-          "runs": 3829,
+          "offset": 383000,
+          "runs": 3830,
           "added": 98,
-          "emptyPages": 82
+          "emptyPages": 83
         },
         "BlackWolf": {
-          "offset": 384900,
-          "runs": 3849,
+          "offset": 385000,
+          "runs": 3850,
           "added": 13,
-          "emptyPages": 102
+          "emptyPages": 103
         },
         "Helinox": {
-          "offset": 382500,
-          "runs": 3825,
+          "offset": 382600,
+          "runs": 3826,
           "added": 141,
-          "emptyPages": 75
+          "emptyPages": 76
         },
         "Darche": {
-          "offset": 384500,
-          "runs": 3845,
+          "offset": 384600,
+          "runs": 3846,
           "added": 51,
-          "emptyPages": 101
+          "emptyPages": 102
         },
         "Sea to Summit": {
-          "offset": 382700,
-          "runs": 3827,
+          "offset": 382800,
+          "runs": 3828,
           "added": 15,
-          "emptyPages": 101
+          "emptyPages": 102
         },
         "Companion": {
-          "offset": 385100,
-          "runs": 3851,
+          "offset": 385200,
+          "runs": 3852,
           "added": 4,
-          "emptyPages": 102
+          "emptyPages": 103
         },
         "Wanderer": {
-          "offset": 385100,
-          "runs": 3851,
+          "offset": 385200,
+          "runs": 3852,
           "added": 2,
-          "emptyPages": 102
+          "emptyPages": 103
         },
         "Vango": {
-          "offset": 28900,
-          "runs": 289,
+          "offset": 29000,
+          "runs": 290,
           "added": 0,
-          "emptyPages": 289
+          "emptyPages": 290
         },
         "Zempire": {
-          "offset": 328600,
-          "runs": 3286,
+          "offset": 328700,
+          "runs": 3287,
           "added": 0,
-          "emptyPages": 134
+          "emptyPages": 135
         }
       }
     },
     "coolers": {
       "brands": {
         "Coleman": {
-          "offset": 384700,
-          "runs": 3847,
+          "offset": 384800,
+          "runs": 3848,
           "added": 15,
-          "emptyPages": 98
+          "emptyPages": 99
         },
         "YETI": {
-          "offset": 384800,
-          "runs": 3848,
+          "offset": 384900,
+          "runs": 3849,
           "added": 6,
-          "emptyPages": 107
+          "emptyPages": 108
         },
         "Dometic": {
-          "offset": 384700,
-          "runs": 3847,
-          "added": 11,
-          "emptyPages": 100
-        },
-        "Engel": {
-          "offset": 87800,
-          "runs": 878,
-          "added": 0,
-          "emptyPages": 258
-        },
-        "Wanderer": {
-          "offset": 385000,
-          "runs": 3850,
-          "added": 3,
-          "emptyPages": 103
-        },
-        "Companion": {
-          "offset": 385000,
-          "runs": 3850,
-          "added": 11,
-          "emptyPages": 101
-        },
-        "Evakool": {
-          "offset": 382000,
-          "runs": 3820,
-          "added": 0,
-          "emptyPages": 109
-        },
-        "Igloo": {
           "offset": 384800,
           "runs": 3848,
-          "added": 9,
+          "added": 11,
           "emptyPages": 101
         },
-        "Sea to Summit": {
-          "offset": 384700,
-          "runs": 3847,
-          "added": 5,
-          "emptyPages": 103
+        "Engel": {
+          "offset": 87900,
+          "runs": 879,
+          "added": 0,
+          "emptyPages": 259
         },
-        "Zempire": {
+        "Wanderer": {
+          "offset": 385100,
+          "runs": 3851,
+          "added": 3,
+          "emptyPages": 104
+        },
+        "Companion": {
+          "offset": 385100,
+          "runs": 3851,
+          "added": 11,
+          "emptyPages": 102
+        },
+        "Evakool": {
           "offset": 382100,
           "runs": 3821,
+          "added": 0,
+          "emptyPages": 110
+        },
+        "Igloo": {
+          "offset": 384900,
+          "runs": 3849,
+          "added": 9,
+          "emptyPages": 102
+        },
+        "Sea to Summit": {
+          "offset": 384800,
+          "runs": 3848,
+          "added": 5,
+          "emptyPages": 104
+        },
+        "Zempire": {
+          "offset": 382200,
+          "runs": 3822,
           "added": 1,
-          "emptyPages": 108
+          "emptyPages": 109
         }
       }
     },
     "stoves": {
       "brands": {
         "Coleman": {
-          "offset": 385100,
-          "runs": 3851,
+          "offset": 385200,
+          "runs": 3852,
           "added": 1,
-          "emptyPages": 102
+          "emptyPages": 103
         },
         "Companion": {
-          "offset": 305600,
-          "runs": 3056,
+          "offset": 307600,
+          "runs": 3076,
           "added": 8,
           "emptyPages": 142
         },
         "Jetboil": {
-          "offset": 384900,
-          "runs": 3849,
+          "offset": 385000,
+          "runs": 3850,
+          "added": 4,
+          "emptyPages": 102
+        },
+        "Primus": {
+          "offset": 385000,
+          "runs": 3850,
           "added": 4,
           "emptyPages": 101
         },
-        "Primus": {
-          "offset": 384900,
-          "runs": 3849,
-          "added": 4,
-          "emptyPages": 100
-        },
         "MSR": {
-          "offset": 28900,
-          "runs": 289,
+          "offset": 29000,
+          "runs": 290,
           "added": 0,
-          "emptyPages": 289
+          "emptyPages": 290
         },
         "Camp Chef": {
-          "offset": 383400,
-          "runs": 3834,
+          "offset": 383500,
+          "runs": 3835,
           "added": 60,
-          "emptyPages": 84
+          "emptyPages": 85
         },
         "Weber": {
-          "offset": 28900,
-          "runs": 289,
+          "offset": 29000,
+          "runs": 290,
           "added": 0,
-          "emptyPages": 289
+          "emptyPages": 290
         },
         "Sea to Summit": {
-          "offset": 28900,
-          "runs": 289,
+          "offset": 29000,
+          "runs": 290,
           "added": 0,
-          "emptyPages": 289
+          "emptyPages": 290
         },
         "Trangia": {
-          "offset": 381700,
-          "runs": 3817,
+          "offset": 381800,
+          "runs": 3818,
           "added": 1,
-          "emptyPages": 108
+          "emptyPages": 109
         },
         "Gasmate": {
-          "offset": 384200,
-          "runs": 3842,
+          "offset": 384300,
+          "runs": 3843,
           "added": 32,
-          "emptyPages": 92
+          "emptyPages": 93
         }
       }
     },
     "lanterns": {
       "brands": {
         "Coleman": {
-          "offset": 384200,
-          "runs": 3842,
+          "offset": 384300,
+          "runs": 3843,
           "added": 25,
-          "emptyPages": 93
+          "emptyPages": 94
         },
         "Black Diamond": {
-          "offset": 384800,
-          "runs": 3848,
+          "offset": 384900,
+          "runs": 3849,
           "added": 2,
-          "emptyPages": 101
+          "emptyPages": 102
         },
         "Goal Zero": {
-          "offset": 335100,
-          "runs": 3351,
+          "offset": 335200,
+          "runs": 3352,
           "added": 4,
-          "emptyPages": 126
+          "emptyPages": 127
         },
         "BioLite": {
-          "offset": 382300,
-          "runs": 3823,
+          "offset": 382400,
+          "runs": 3824,
           "added": 5,
-          "emptyPages": 101
+          "emptyPages": 102
         },
         "Ledlenser": {
-          "offset": 384700,
-          "runs": 3847,
+          "offset": 384800,
+          "runs": 3848,
           "added": 11,
-          "emptyPages": 98
+          "emptyPages": 99
         },
         "Barebones": {
-          "offset": 385000,
-          "runs": 3850,
+          "offset": 385100,
+          "runs": 3851,
           "added": 2,
-          "emptyPages": 101
+          "emptyPages": 102
         },
         "Sea to Summit": {
-          "offset": 382700,
-          "runs": 3827,
+          "offset": 382800,
+          "runs": 3828,
           "added": 79,
-          "emptyPages": 87
+          "emptyPages": 88
         },
         "OZtrail": {
-          "offset": 381600,
-          "runs": 3816,
+          "offset": 381700,
+          "runs": 3817,
           "added": 107,
-          "emptyPages": 67
+          "emptyPages": 68
         },
         "Companion": {
-          "offset": 384700,
-          "runs": 3847,
+          "offset": 384800,
+          "runs": 3848,
           "added": 3,
-          "emptyPages": 100
+          "emptyPages": 101
         },
         "Vango": {
-          "offset": 28600,
-          "runs": 286,
+          "offset": 28700,
+          "runs": 287,
           "added": 0,
-          "emptyPages": 286
+          "emptyPages": 287
         }
       }
     },
     "sleep-systems": {
       "brands": {
         "Sea to Summit": {
-          "offset": 383600,
-          "runs": 3836,
+          "offset": 383700,
+          "runs": 3837,
           "added": 14,
-          "emptyPages": 88
+          "emptyPages": 89
         },
         "Coleman": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         },
         "Therm-a-Rest": {
-          "offset": 380500,
-          "runs": 3805,
+          "offset": 380600,
+          "runs": 3806,
           "added": 2,
-          "emptyPages": 101
+          "emptyPages": 102
         },
         "BlackWolf": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         },
         "Exped": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         },
         "Darche": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         },
         "Companion": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         },
         "OZtrail": {
-          "offset": 284200,
-          "runs": 2842,
+          "offset": 284300,
+          "runs": 2843,
           "added": 2,
-          "emptyPages": 152
+          "emptyPages": 153
         },
         "Wanderer": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         },
         "Big Agnes": {
-          "offset": 28700,
-          "runs": 287,
+          "offset": 28800,
+          "runs": 288,
           "added": 0,
-          "emptyPages": 287
+          "emptyPages": 288
         }
       }
     }
