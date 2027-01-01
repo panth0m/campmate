@@ -168,9 +168,23 @@
     "category": "chairs"
   },
   {
+    "slug": "top-10-camping-chairs-australia-2027",
+    "title": "Top 10 Best Camping Chairs in Australia (2027)",
+    "excerpt": "The best camping chairs for Australian campers in 2027. Compare prices, ratings and store links before you buy.",
+    "type": "best-list",
+    "category": "chairs"
+  },
+  {
     "slug": "top-10-camping-lanterns-australia-2026",
     "title": "Top 10 Best Camping Lanterns in Australia (2026)",
     "excerpt": "The best camping lanterns for Australian campers in 2026. Compare prices, ratings and store links before you buy.",
+    "type": "best-list",
+    "category": "lanterns"
+  },
+  {
+    "slug": "top-10-camping-lanterns-australia-2027",
+    "title": "Top 10 Best Camping Lanterns in Australia (2027)",
+    "excerpt": "The best camping lanterns for Australian campers in 2027. Compare prices, ratings and store links before you buy.",
     "type": "best-list",
     "category": "lanterns"
   },
@@ -182,9 +196,23 @@
     "category": "stoves"
   },
   {
+    "slug": "top-10-camping-stoves-australia-2027",
+    "title": "Top 10 Best Camping Stoves in Australia (2027)",
+    "excerpt": "The best camping stoves for Australian campers in 2027. Compare prices, ratings and store links before you buy.",
+    "type": "best-list",
+    "category": "stoves"
+  },
+  {
     "slug": "top-10-camping-tents-australia-2026",
     "title": "Top 10 Best Camping Tents in Australia (2026)",
     "excerpt": "The best camping tents for Australian campers in 2026. Compare prices, ratings and store links before you buy.",
+    "type": "best-list",
+    "category": "tents"
+  },
+  {
+    "slug": "top-10-camping-tents-australia-2027",
+    "title": "Top 10 Best Camping Tents in Australia (2027)",
+    "excerpt": "The best camping tents for Australian campers in 2027. Compare prices, ratings and store links before you buy.",
     "type": "best-list",
     "category": "tents"
   },
@@ -196,9 +224,23 @@
     "category": "coolers"
   },
   {
+    "slug": "top-10-coolers-ice-boxes-australia-2027",
+    "title": "Top 10 Best Coolers & Ice Boxes in Australia (2027)",
+    "excerpt": "The best coolers & ice boxes for Australian campers in 2027. Compare prices, ratings and store links before you buy.",
+    "type": "best-list",
+    "category": "coolers"
+  },
+  {
     "slug": "top-10-sleeping-bags-mats-australia-2026",
     "title": "Top 10 Best Sleeping Bags & Mats in Australia (2026)",
     "excerpt": "The best sleeping bags & mats for Australian campers in 2026. Compare prices, ratings and store links before you buy.",
+    "type": "best-list",
+    "category": "sleep-systems"
+  },
+  {
+    "slug": "top-10-sleeping-bags-mats-australia-2027",
+    "title": "Top 10 Best Sleeping Bags & Mats in Australia (2027)",
+    "excerpt": "The best sleeping bags & mats for Australian campers in 2027. Compare prices, ratings and store links before you buy.",
     "type": "best-list",
     "category": "sleep-systems"
   },
